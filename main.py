@@ -40,7 +40,7 @@ class PINN(nn.Module):
 
 
 # 3. Physics-Based Loss Function
-def pde_loss(model, r, z, rho, mu):\
+def pde_loss(model, r, z, rho, mu):
     """
     Computes the loss based on the Navier-Stokes and continuity equations.
     This function uses automatic differentiation to get the required derivatives.
